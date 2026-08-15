@@ -15,7 +15,7 @@ Small, focused, fully-typed TypeScript packages — each one ships its own types
 
 ## 📦 Packages
 
-Reusable pieces published to npm under the [`@soroush.tech`](https://www.npmjs.com/org/soroush.tech) scope.
+Reusable pieces published to npm, most under the [`@soroush.tech`](https://www.npmjs.com/org/soroush.tech) scope.
 
 ### [`@soroush.tech/styled-system`](https://www.npmjs.com/package/@soroush.tech/styled-system)
 
@@ -65,6 +65,16 @@ toward the same 100% bar as unit and component tests.
 
 Run A/B function and package-version benchmarks inside a CPU/RAM-pinned Docker sandbox —
 stable numbers on noisy machines, results as markdown tables.
+
+### [`oxfmt-quick`](https://www.npmjs.com/package/oxfmt-quick)
+
+[![npm](https://img.shields.io/npm/v/oxfmt-quick?color=00FC40&label=npm)](https://www.npmjs.com/package/oxfmt-quick)
+[![downloads](https://img.shields.io/npm/dm/oxfmt-quick?color=181717&label=downloads)](https://www.npmjs.com/package/oxfmt-quick)
+
+🧹 **For the [Oxc](https://oxc.rs) toolchain.** Runs `oxfmt` on the files you actually changed and
+re-stages them — what `pretty-quick` is to Prettier. A file staged and then edited again is
+formatted but deliberately left unstaged, so a commit is never widened with work you chose not to
+stage. Published unscoped, in [its own repository](https://github.com/soroush-tech/oxfmt-quick).
 
 ---
 
