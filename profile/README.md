@@ -7,15 +7,77 @@
 Small, focused, fully-typed TypeScript packages — each one ships its own types, a license, and 100% test coverage.
 
 <a href="https://www.npmjs.com/org/soroush.tech"><img alt="npm org" src="https://img.shields.io/badge/npm-@soroush.tech-CB3837?style=for-the-badge&logo=npm&logoColor=white"></a>
+<a href="https://www.npmjs.com/org/umber-style"><img alt="UmberStyle on npm" src="https://img.shields.io/badge/npm-@umber--style-CB3837?style=for-the-badge&logo=npm&logoColor=white"></a>
+<a href="https://www.npmjs.com/org/gild-ui"><img alt="Gild UI on npm" src="https://img.shields.io/badge/npm-@gild--ui-CB3837?style=for-the-badge&logo=npm&logoColor=white"></a>
 <a href="https://soroush.tech"><img alt="Website" src="https://img.shields.io/badge/soroush.tech-00FC40?style=for-the-badge&logo=googlechrome&logoColor=black"></a>
 
 </div>
 
 ---
 
+## ✨ Highlights
+
+Three projects, each built on the one before: **UmberStyle** styles it, **Gild UI** gives it components,
+and **Soroush Studio** designs it while it runs.
+
+### [UmberStyle](https://github.com/soroush-tech/umber-style)
+
+[![npm](https://img.shields.io/npm/v/%40umber-style%2Freact?color=00FC40&label=npm)](https://www.npmjs.com/package/@umber-style/react)
+[![downloads](https://img.shields.io/npm/dm/%40umber-style%2Freact?color=181717&label=downloads)](https://www.npmjs.com/package/@umber-style/react)
+
+One styling engine for React, Vue, React Native and plain JavaScript. Theme tokens are CSS variables, so
+switching a theme re-renders nothing. It works in server components, brings typed animation, and can write
+your static styles to CSS files at build time with Vite or Next.js.
+
+```tsx
+import { styled } from '@umber-style/react'
+
+const Card = styled('div')(({ theme }) => ({
+  padding: theme.spacing.md,
+  background: theme.palette.surface,
+  '&:hover': { background: theme.palette.raised },
+}))
+```
+
+| Platform | Package |
+| --- | --- |
+| React | [`@umber-style/react`](https://www.npmjs.com/package/@umber-style/react) |
+| Next.js | [`@umber-style/next`](https://www.npmjs.com/package/@umber-style/next), beside the React package |
+| Vue | [`@umber-style/vue`](https://www.npmjs.com/package/@umber-style/vue) |
+| React Native | [`@umber-style/react-native`](https://www.npmjs.com/package/@umber-style/react-native) |
+| Animation, on each of them | [`@umber-style/motion`](https://www.npmjs.com/package/@umber-style/motion) |
+
+Try it in your browser:
+[React](https://stackblitz.com/github/soroush-tech/umber-style/tree/main/examples/showcase?file=src/App.tsx) ·
+[Next.js](https://stackblitz.com/github/soroush-tech/umber-style/tree/main/examples/next?file=app/page.tsx) ·
+[Vue](https://stackblitz.com/github/soroush-tech/umber-style/tree/main/examples/vue?file=src/App.vue) ·
+[React Native](https://stackblitz.com/github/soroush-tech/umber-style/tree/main/examples/react-native?file=App.tsx)
+— or read the [docs](https://github.com/soroush-tech/umber-style/blob/main/docs/README.md).
+
+### [Gild UI](https://github.com/soroush-tech/gild-ui)
+
+[![npm](https://img.shields.io/npm/v/%40gild-ui%2Freact?color=00FC40&label=npm)](https://www.npmjs.com/package/@gild-ui/react)
+[![downloads](https://img.shields.io/npm/dm/%40gild-ui%2Freact?color=181717&label=downloads)](https://www.npmjs.com/package/@gild-ui/react)
+
+A design system built on UmberStyle: the same components, props and themes for
+[React](https://www.npmjs.com/package/@gild-ui/react), [Vue](https://www.npmjs.com/package/@gild-ui/vue) and
+[React Native](https://www.npmjs.com/package/@gild-ui/react-native), with a
+[command line](https://www.npmjs.com/package/@gild-ui/cli) that sets it up in your app or starts a new one.
+Markdown editing and rendering come as packages of their own, and an
+[MCP server](https://www.npmjs.com/package/@gild-ui/mcp) lets AI coding tools read the components and tokens.
+
+### [Soroush Studio](https://soroush.studio)
+
+<a href="https://soroush.studio"><img alt="Early access" src="https://img.shields.io/badge/early_access-soroush.studio-00FC40?style=flat-square"></a>
+
+Design your live product, right where it runs. The studio opens your running app as the canvas — its pages,
+its data, its components — and every change made on it lands in the code as a normal commit.
+
+---
+
 ## 📦 Packages
 
-Reusable pieces published to npm, most under the [`@soroush.tech`](https://www.npmjs.com/org/soroush.tech) scope.
+More reusable pieces published to npm, most under the [`@soroush.tech`](https://www.npmjs.com/org/soroush.tech) scope.
 
 ### [`@soroush.tech/styled-system`](https://www.npmjs.com/package/@soroush.tech/styled-system)
 
@@ -24,23 +86,6 @@ Reusable pieces published to npm, most under the [`@soroush.tech`](https://www.n
 
 A type-safe styled-props design system. Build components from theme tokens with `system()` — spacing,
 color, typography, and variants, all inferred from your theme with zero manual union types.
-
-### [`@soroush.tech/design-system`](https://www.npmjs.com/package/@soroush.tech/design-system)
-
-[![npm](https://img.shields.io/npm/v/%40soroush.tech%2Fdesign-system?color=00FC40&label=npm)](https://www.npmjs.com/package/@soroush.tech/design-system)
-[![downloads](https://img.shields.io/npm/dm/%40soroush.tech%2Fdesign-system?color=181717&label=downloads)](https://www.npmjs.com/package/@soroush.tech/design-system)
-
-A themeable React component library powered by `@soroush.tech/styled-system` and its own styling
-engine — token-driven light/dark theming, `createTheme` with per-component defaults and style
-overrides, and accessible primitives from `Button` to `Modal`.
-
-### [`@soroush.tech/markdown`](https://www.npmjs.com/package/@soroush.tech/markdown)
-
-[![npm](https://img.shields.io/npm/v/%40soroush.tech%2Fmarkdown?color=00FC40&label=npm)](https://www.npmjs.com/package/@soroush.tech/markdown)
-[![downloads](https://img.shields.io/npm/dm/%40soroush.tech%2Fmarkdown?color=181717&label=downloads)](https://www.npmjs.com/package/@soroush.tech/markdown)
-
-Headless, composable markdown editing and rendering for the design system — a controlled editor,
-a themed preview renderer, and lazy-loaded mermaid diagrams.
 
 ### [`@soroush.tech/vite-plugin-msw-server`](https://www.npmjs.com/package/@soroush.tech/vite-plugin-msw-server)
 
@@ -112,6 +157,8 @@ comments via the [bench GitHub App](https://github.com/apps/soroush-bench).
 <p>
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
 <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white">
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+<img alt="Vue" src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white">
 <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
 <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white">
 <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
@@ -123,5 +170,7 @@ comments via the [bench GitHub App](https://github.com/apps/soroush-bench).
 <div align="center">
 
 **[🌐 soroush.tech](https://soroush.tech)** · **[📦 npm](https://www.npmjs.com/org/soroush.tech)**
+
+<sub>Need a break? <a href="https://minesweeper.is/">Play Minesweeper</a> 💣</sub>
 
 </div>
