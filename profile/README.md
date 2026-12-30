@@ -7,8 +7,8 @@
 Small, focused, fully-typed TypeScript packages — each one ships its own types, a license, and 100% test coverage.
 
 <a href="https://www.npmjs.com/org/soroush.tech"><img alt="npm org" src="https://img.shields.io/badge/npm-@soroush.tech-CB3837?style=for-the-badge&logo=npm&logoColor=white"></a>
-<a href="https://www.npmjs.com/org/umber-style"><img alt="UmberStyle on npm" src="https://img.shields.io/badge/npm-@umber--style-CB3837?style=for-the-badge&logo=npm&logoColor=white"></a>
-<a href="https://www.npmjs.com/org/gild-ui"><img alt="Gild UI on npm" src="https://img.shields.io/badge/npm-@gild--ui-CB3837?style=for-the-badge&logo=npm&logoColor=white"></a>
+<a href="https://www.npmjs.com/org/umber-style"><img alt="UmberStyle on npm" src="https://img.shields.io/badge/npm-@umber--style-8A3324?style=for-the-badge&logo=npm&logoColor=white"></a>
+<a href="https://www.npmjs.com/org/gild-ui"><img alt="Gild UI on npm" src="https://img.shields.io/badge/npm-@gild--ui-D4A017?style=for-the-badge&logo=npm&logoColor=white"></a>
 <a href="https://soroush.tech"><img alt="Website" src="https://img.shields.io/badge/soroush.tech-00FC40?style=for-the-badge&logo=googlechrome&logoColor=black"></a>
 
 </div>
@@ -22,7 +22,7 @@ and **Soroush Studio** designs it while it runs.
 
 ### [UmberStyle](https://github.com/soroush-tech/umber-style)
 
-[![npm](https://img.shields.io/npm/v/%40umber-style%2Freact?color=00FC40&label=npm)](https://www.npmjs.com/package/@umber-style/react)
+[![npm](https://img.shields.io/npm/v/%40umber-style%2Freact?color=8A3324&label=npm)](https://www.npmjs.com/package/@umber-style/react)
 [![downloads](https://img.shields.io/npm/dm/%40umber-style%2Freact?color=181717&label=downloads)](https://www.npmjs.com/package/@umber-style/react)
 
 One styling engine for React, Vue, React Native and plain JavaScript. Theme tokens are CSS variables, so
@@ -56,7 +56,7 @@ Try it in your browser:
 
 ### [Gild UI](https://github.com/soroush-tech/gild-ui)
 
-[![npm](https://img.shields.io/npm/v/%40gild-ui%2Freact?color=00FC40&label=npm)](https://www.npmjs.com/package/@gild-ui/react)
+[![npm](https://img.shields.io/npm/v/%40gild-ui%2Freact?color=D4A017&label=npm)](https://www.npmjs.com/package/@gild-ui/react)
 [![downloads](https://img.shields.io/npm/dm/%40gild-ui%2Freact?color=181717&label=downloads)](https://www.npmjs.com/package/@gild-ui/react)
 
 A design system built on UmberStyle: the same components, props and themes for
@@ -68,7 +68,7 @@ Markdown editing and rendering come as packages of their own, and an
 
 ### [Soroush Studio](https://soroush.studio)
 
-<a href="https://soroush.studio"><img alt="Early access" src="https://img.shields.io/badge/early_access-soroush.studio-00FC40?style=flat-square"></a>
+<a href="https://soroush.studio"><img alt="Early access" src="https://img.shields.io/badge/early_access-soroush.studio-6DC791?style=flat-square"></a>
 
 Design your live product, right where it runs. The studio opens your running app as the canvas — its pages,
 its data, its components — and every change made on it lands in the code as a normal commit.
@@ -89,7 +89,7 @@ color, typography, and variants, all inferred from your theme with zero manual u
 
 ### [`@soroush.tech/vite-plugin-msw-server`](https://www.npmjs.com/package/@soroush.tech/vite-plugin-msw-server)
 
-[![npm](https://img.shields.io/npm/v/%40soroush.tech%2Fvite-plugin-msw-server?color=00FC40&label=npm)](https://www.npmjs.com/package/@soroush.tech/vite-plugin-msw-server)
+[![npm](https://img.shields.io/npm/v/%40soroush.tech%2Fvite-plugin-msw-server?color=FF6A33&label=npm)](https://www.npmjs.com/package/@soroush.tech/vite-plugin-msw-server)
 [![downloads](https://img.shields.io/npm/dm/%40soroush.tech%2Fvite-plugin-msw-server?color=181717&label=downloads)](https://www.npmjs.com/package/@soroush.tech/vite-plugin-msw-server)
 
 🎭 **Made for end-to-end tests.** Mock the *server side* of your app — runs an `msw/node` server inside
@@ -97,7 +97,7 @@ Vite so SSR data loaders and SSG prerendering resolve against your mocks. No net
 
 ### [`@soroush.tech/playwright-coverage`](https://www.npmjs.com/package/@soroush.tech/playwright-coverage)
 
-[![npm](https://img.shields.io/npm/v/%40soroush.tech%2Fplaywright-coverage?color=00FC40&label=npm)](https://www.npmjs.com/package/@soroush.tech/playwright-coverage)
+[![npm](https://img.shields.io/npm/v/%40soroush.tech%2Fplaywright-coverage?color=2EAD33&label=npm)](https://www.npmjs.com/package/@soroush.tech/playwright-coverage)
 [![downloads](https://img.shields.io/npm/dm/%40soroush.tech%2Fplaywright-coverage?color=181717&label=downloads)](https://www.npmjs.com/package/@soroush.tech/playwright-coverage)
 
 Collect V8 coverage from your Playwright runs and fold it into your coverage report — so e2e counts
@@ -105,7 +105,7 @@ toward the same 100% bar as unit and component tests.
 
 ### [`@soroush.tech/bench`](https://www.npmjs.com/package/@soroush.tech/bench)
 
-[![npm](https://img.shields.io/npm/v/%40soroush.tech%2Fbench?color=00FC40&label=npm)](https://www.npmjs.com/package/@soroush.tech/bench)
+[![npm](https://img.shields.io/npm/v/%40soroush.tech%2Fbench?color=2496ED&label=npm)](https://www.npmjs.com/package/@soroush.tech/bench)
 [![downloads](https://img.shields.io/npm/dm/%40soroush.tech%2Fbench?color=181717&label=downloads)](https://www.npmjs.com/package/@soroush.tech/bench)
 
 Run A/B function and package-version benchmarks inside a CPU/RAM-pinned Docker sandbox —
@@ -113,7 +113,7 @@ stable numbers on noisy machines, results as markdown tables.
 
 ### [`oxfmt-quick`](https://www.npmjs.com/package/oxfmt-quick)
 
-[![npm](https://img.shields.io/npm/v/oxfmt-quick?color=00FC40&label=npm)](https://www.npmjs.com/package/oxfmt-quick)
+[![npm](https://img.shields.io/npm/v/oxfmt-quick?color=32F3E9&label=npm)](https://www.npmjs.com/package/oxfmt-quick)
 [![downloads](https://img.shields.io/npm/dm/oxfmt-quick?color=181717&label=downloads)](https://www.npmjs.com/package/oxfmt-quick)
 
 🧹 **For the [Oxc](https://oxc.rs) toolchain.** Runs `oxfmt` on the files you actually changed and
